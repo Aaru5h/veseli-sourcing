@@ -29,9 +29,15 @@ export default function ImprintPage() {
               Company Information
             </h2>
             <p className="mt-2">
+              Albin Veseli
+              <br />
               Veseli Sourcing
               <br />
-              [Street Address, Postal Code, City, Country]
+              Lischkestraße 7
+              <br />
+              42119 Wuppertal
+              <br />
+              Germany
             </p>
           </div>
           <div>
@@ -41,17 +47,7 @@ export default function ImprintPage() {
             <p className="mt-2">
               Email: contact@veselisourcing.com
               <br />
-              Phone: [Business Phone Number]
-            </p>
-          </div>
-          <div>
-            <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
-              Registration &amp; Tax ID
-            </h2>
-            <p className="mt-2">
-              Managing Director / Owner: [Full Name]
-              <br />
-              VAT ID (USt-IdNr.): [To be added upon registration]
+              Phone: +49 178 3962399
             </p>
           </div>
         </div>

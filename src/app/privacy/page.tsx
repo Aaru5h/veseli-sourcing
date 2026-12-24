@@ -26,28 +26,50 @@ export default function PrivacyPage() {
         <div className="mt-10 space-y-6 border border-[#2b3848] bg-[#131d2a] p-8 text-sm leading-relaxed text-[#c7cfda]">
           <div>
             <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
-              1. Inquiry Data Processing
+              1. Controller
+            </h2>
+            <p className="mt-2">
+              Albin Veseli, Veseli Sourcing, Lischkestraße 7, 42119 Wuppertal,
+              Germany. Email: contact@veselisourcing.com, phone: +49 178 3962399.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
+              2. Hosting
+            </h2>
+            <p className="mt-2">
+              This website is hosted by Netlify, Inc. (USA). When you visit it,
+              Netlify processes technical data such as your IP address and the time
+              of the request to deliver and secure the site (Art. 6(1)(f) GDPR).
+            </p>
+          </div>
+          <div>
+            <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
+              3. Inquiry Data Processing
             </h2>
             <p className="mt-2">
               When you submit an inquiry via our contact form, we process your
               role, name/company, business email, optional phone/region, and
               message solely to evaluate and respond to your B2B sourcing or
-              partnership request (Art. 6(1)(b) &amp; (f) GDPR).
+              partnership request (Art. 6(1)(b) &amp; (f) GDPR). Inquiries are
+              processed on Netlify and delivered to us by email through Resend
+              (USA). We keep them only as long as needed to handle your request
+              or as the law requires.
             </p>
           </div>
           <div>
             <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
-              2. Language Preference
+              4. Language Preference
             </h2>
             <p className="mt-2">
               Your selected interface language is stored locally in your browser
-              (`localStorage`) so the site remains in your preferred language
+              (local storage) so the site remains in your preferred language
               across visits. No advertising or tracking cookies are used.
             </p>
           </div>
           <div>
             <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#b9c9dc]">
-              3. Your Rights
+              5. Your Rights
             </h2>
             <p className="mt-2">
               You have the right to request access, correction, or deletion of
@@ -58,7 +80,8 @@ export default function PrivacyPage() {
               >
                 contact@veselisourcing.com
               </a>
-              .
+              . You can also object to or restrict processing, and lodge a
+              complaint with a data protection supervisory authority.
             </p>
           </div>
         </div>

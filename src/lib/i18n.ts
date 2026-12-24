@@ -436,9 +436,9 @@ export const SOURCE_CONTENT: TranslationContent = {
     backHome: "← Back to Veseli Sourcing",
     imprintTitle: "Imprint / Legal Notice",
     imprintSubtitle:
-      "Company & regulatory details template — complete with registered business details before going live.",
+      "Information pursuant to § 5 DDG (German Digital Services Act).",
     privacyTitle: "Privacy Policy",
     privacySubtitle:
-      "Data protection overview for business inquiries (GDPR-ready template).",
+      "How we handle your personal data.",
   },
 };
