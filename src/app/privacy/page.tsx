@@ -53,8 +53,9 @@ export default function PrivacyPage() {
               message solely to evaluate and respond to your B2B sourcing or
               partnership request (Art. 6(1)(b) &amp; (f) GDPR). Inquiries are
               processed on Netlify and delivered to us by email through Resend
-              (USA). We keep them only as long as needed to handle your request
-              or as the law requires.
+              (USA). Our email is hosted by Zoho, and the mailboxes are stored in
+              India. We keep inquiries only as long as needed to handle your
+              request or as the law requires.
             </p>
           </div>
           <div>

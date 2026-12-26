@@ -70,7 +70,8 @@ export async function POST(req: NextRequest) {
 
     // Optional Resend email delivery
     const resendApiKey = process.env.RESEND_API_KEY;
-    const toEmail = process.env.CONTACT_TO_EMAIL;
+    const toEmail =
+      process.env.CONTACT_TO_EMAIL || "contact@veselisourcing.com";
     const fromEmail =
       process.env.CONTACT_FROM_EMAIL ?? "Veseli Sourcing <onboarding@resend.dev>";
 
